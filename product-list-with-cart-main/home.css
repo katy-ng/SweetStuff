@@ -1,0 +1,211 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/*Preparation*/
+:root{
+    --red: hsl(14, 86%, 42%);
+    --green: hsl(159, 69%, 38%);
+    --rose50: #fcf9f7;
+    --rose100: #f4edeb;
+    --rose300: hsl(14, 25%, 72%);
+    --rose400: hsl(7, 20%, 60%);
+    --rose500: hsl(12, 20%, 44%);
+    --rose900: hsl(14, 65%, 9%);
+    --pink: #f88dab;
+    --crimson: #9c103d;
+    --dark-pink: #d65d79;
+    --beige: #fcf9f7;
+}
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  color:var(--dark-pink);
+}
+body{
+    background-color: var(--beige);
+}
+a {
+  text-decoration: none;
+  color:var(--dark-pink);
+}
+
+/*Navigation Bar*/
+.nav-bar-container {
+    background-image:url(assets/images/pinkPicnicDesign.png);
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 15rem;
+}
+.nav-bar-border{
+    width:100%;
+    height:0.1rem;
+    background-color: var(--crimson);
+}
+.logo-box{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 45rem;
+    height: 25rem;
+    margin-right: 10%;
+}
+.nav-bar-box{
+    display: flex;
+    justify-content: flex-end;
+    width: 5%;
+    height: 2%;
+    gap:6%;
+    margin-top: 10rem;
+    margin-left: 7%;
+    margin-bottom:4rem;
+}
+div.nav-bar-box, a.nav-bar-box{
+    color:var(--dark-pink);
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 550;
+}
+div.nav-bar-box:hover, .nav-bar-box a:hover{
+    color: var(--pink);
+    transition: all 0.3s ease;
+}
+.content-container{
+    display:flex;
+    width:100%;
+    height:100%;
+    flex-direction:row;
+    align-content:stretch;
+    background-color:var(--dark-pink);
+}
+.page-title{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:4rem;
+    font-family: "the-seasons", sans-serif;
+    font-weight: 600;
+    font-size:2.8rem;
+    font-style:italic;
+    color:white;
+}
+
+.content-container{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.slide-container{
+    display:grid;
+    grid-template-columns: 5% 90% 5%;
+    gap: 1rem 0.5rem;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-bottom:10rem;
+}
+.slide-img-container{
+    width:100%;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    align-content:center;
+    opacity: 1;
+    transition: opacity 0.4s ease-in-out;
+}
+.slide-img-container.fade-out {
+    opacity: 0;
+}
+.img-container img{
+    width:55rem;
+    height:40rem;
+    border:1rem solid;
+    border-radius:3rem;
+}
+.caption-container{
+    font-weight:100;
+    font-size:2.5rem;
+}
+.prev-button, .next-button{
+    height:4rem;
+    width:5rem;
+    font-size:2rem;
+    color:var(--dark-pink);
+    background-image:url(assets/images/pinkPicnicDesign.png);
+    border:0.3rem solid var(--pink);
+    border-radius:10rem;
+}
+.prev-button:hover, .next-button:hover{
+    opacity:0.75;
+    transition: opacity 0.2s ease;
+}
+
+.about-container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:5rem;
+    margin:5rem auto 15rem;
+    max-width:1200px;
+    background-image:url(assets/images/pinkPicnicDesign.png);
+    align-items:center;
+    justify-items:center;
+}
+.about-container h3{
+    font-size:1rem;
+    font-weight:600;
+}
+.about-container p{
+    font-size:1rem;
+}
+.about-company-message, .about-website-message {
+  background-image: url(assets/images/notepicnicBG.png);
+  border-radius: 5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1.3rem;
+  margin:2rem;
+}
+.about-company-message {
+  grid-column: 1 / 3;
+}
+.about-website-message {
+  grid-column: 2 / 4;
+}
+.message-box {
+  padding: 2.5rem;
+  text-align: center;
+  max-width: 90%;
+}
+
+.logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#logo-message {
+  max-width: 100%;
+  height: auto;
+  width: 28rem;
+  align-self:flex-start;
+}
+#favicon-logo {
+  max-width: 100%;
+  height: auto;
+  width: 18rem;
+  border:0.1rem solid var(--pink);
+  border-radius:40rem;
+}
+
+.message-box a{
+    text-decoration:underline;
+    display:inline;
+}
+.message-box a:hover{
+    color:var(--pink);
+    transition: all 0.3s ease;
+}

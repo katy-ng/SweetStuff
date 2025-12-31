@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/cupcake.png">
+    <title>SweetStuff</title>
+    <link rel="stylesheet" href="catalog.css">
+
+  </head>
+
+  <body>
+    <!--navigation bar-->
+    <div class="nav-bar-container">
+      <div class="logo-box">
+        <img src="./assets/images/logo.png" alt="SweetSelector Logo" style="height:100%; width:auto; margin-left:10%;">
+      </div>
+      <div class="nav-bar-box"><a href="home.html">Home</a></div>
+      <div class="nav-bar-box"><a href="catalog.html">Catalog</a></div>
+    </div>
+    <div class="nav-bar-border"></div>
+
+    <!--announcements-->
+    <div class="announcement-box">
+      <p>50% OFF the entire site | Website Launch SALE!</p>
+    </div>
+
+    <br>
+    <br>
+    <h1 class="page-title">Catalog</h1>
+    <br>
+    
+    <!--content containers holds everything under the nav bar-->
+    <div class="content-container">
+      <!--catalog grid that the product cards will be generated in-->
+      <div class="catalog-container"></div>
+      <!--cart sidebar-->
+      <div class="cart-container">
+        <br>
+        <h1>Cart</h1>
+        <button class="confirm-order-button">Confirm Order</button>
+        <div class="total-container"></div>
+        <div class="cart-item-list-container"></div>
+      </div>
+    </div>
+
+    <!--generates the product cards according to data.json-->
+    <script src="catalog.js"></script>
+
+  </body>
+</html>
